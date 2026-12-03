@@ -1,10 +1,10 @@
 #!/bin/sh
 set -eu
-release=https://github.com/ekim322/MagicSwitch/releases/download/v0.2.0
-checksum=3c64588dc93e6b5ef0120d053d782653275a9aca841a74fa531ebfbbfc886ee4
+release=https://github.com/ekim322/MagicSwitch/releases/download/v0.3.0
+checksum=94f63e785aedf232cb61643d9cdc72d251b1226439ed9bf9a48fd49cc56f699b
 if [ "$(uname -s)" != Darwin ]; then echo "MagicSwitch requires a Mac."; exit 1; fi
 if [ "$(sw_vers -productVersion | cut -d. -f1)" -lt 13 ]; then echo "MagicSwitch requires macOS 13 or later."; exit 1; fi
-if pgrep -x MagicSwitch >/dev/null; then echo "Quit MagicSwitch from its Keyboard menu, then run this installer again."; exit 1; fi
+if pgrep -x MagicSwitch >/dev/null; then echo "Quit MagicSwitch from its keyboard menu bar icon, then run this installer again."; exit 1; fi
 mkdir -p "$HOME/Applications"
 stage=$(mktemp -d "$HOME/Applications/.magicswitch.XXXXXXXX")
 trap 'rm -rf "$stage"' EXIT

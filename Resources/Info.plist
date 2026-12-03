@@ -1,1 +1,28 @@
-<plist version="1.0"><dict><key>CFBundleIdentifier</key><string>local.magicswitch.app</string><key>CFBundleExecutable</key><string>MagicSwitch</string><key>CFBundlePackageType</key><string>APPL</string><key>LSUIElement</key><true/><key>NSBluetoothAlwaysUsageDescription</key><string>Connect your paired keyboard to this Mac.</string></dict></plist>
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleExecutable</key>
+	<string>MagicSwitch</string>
+	<key>CFBundleIdentifier</key>
+	<string>local.magicswitch.app</string>
+	<key>CFBundleName</key>
+	<string>MagicSwitch</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>0.2.0</string>
+	<key>CFBundleVersion</key>
+	<string>2</string>
+	<key>LSUIElement</key>
+	<true/>
+	<key>NSBluetoothAlwaysUsageDescription</key>
+	<string>Connect your paired keyboard to this Mac.</string>
+	<key>NSBonjourServices</key>
+	<array>
+		<string>_magicswitch._tcp</string>
+	</array>
+	<key>NSLocalNetworkUsageDescription</key>
+	<string>Find the Mac you choose and coordinate keyboard switching.</string>
+</dict>
+</plist>

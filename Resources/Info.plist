@@ -1,0 +1,1 @@
+<plist version="1.0"><dict><key>CFBundleIdentifier</key><string>local.magicswitch.app</string><key>CFBundleExecutable</key><string>MagicSwitch</string><key>CFBundlePackageType</key><string>APPL</string><key>LSUIElement</key><true/><key>NSBluetoothAlwaysUsageDescription</key><string>Connect your paired keyboard to this Mac.</string></dict></plist>
